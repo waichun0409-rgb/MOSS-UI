@@ -1,0 +1,147 @@
+/*
+ MOSS UI DESIGN STARTER — architectural reference only.
+ Adapt selector names to the NEW node; do not copy #6075 backend or global selectors.
+ The actual anchor CSS is reference/anchor002_v1.1.2_original.css.
+*/
+
+.moss-ui-node {
+  --moss-ui-shell: #000000;
+  --moss-ui-data-surface: #202020;
+  --moss-ui-border: #303030;
+  --moss-ui-ink: #f3f4f6;
+  --moss-ui-muted: #a7a9b0;
+  --moss-ui-accent: #dbff37;
+  --moss-ui-info-bg: #2b2f1b;
+  --moss-ui-info-border: #515a2a;
+  --moss-ui-info-text: #dfff6b;
+  --moss-ui-action-gradient: linear-gradient(105deg, #74f986 0%, #d8ff35 75%, #ebff56 100%);
+  color: var(--moss-ui-ink);
+  background: var(--moss-ui-shell);
+  border: 1px solid var(--moss-ui-border);
+  border-radius: 9px;
+  font: 13px/1.45 system-ui, 'Segoe UI', sans-serif;
+  overflow: hidden;
+}
+
+.moss-ui-node .moss-ui-index {
+  display: grid;
+  grid-template-rows: 42px minmax(0,1fr);
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--moss-ui-shell);
+  border: 1px solid var(--moss-ui-border);
+  border-radius: 11px;
+}
+
+.moss-ui-node .moss-ui-index-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 4px;
+  padding: 0 5px;
+  min-width: 0;
+  background: var(--moss-ui-shell);
+  border-bottom: 1px solid var(--moss-ui-border);
+}
+
+.moss-ui-node .moss-ui-index-title {
+  flex: none;
+  white-space: nowrap;
+  font: 650 11px/1.3 system-ui,'Segoe UI',sans-serif;
+  text-transform: uppercase;
+}
+
+.moss-ui-node .moss-ui-info-tag {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 21px;
+  padding: 1px 4px;
+  border: 1px solid var(--moss-ui-info-border);
+  border-radius: 6px;
+  background: var(--moss-ui-info-bg);
+  color: var(--moss-ui-info-text);
+  font: 600 10px/1.25 system-ui,'Segoe UI',sans-serif;
+  font-variant-numeric: tabular-nums;
+  text-transform: uppercase;
+}
+
+.moss-ui-node .moss-ui-actions {
+  margin-inline-start: auto;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 4px;
+  align-items: center;
+  flex: none;
+}
+
+.moss-ui-node .moss-ui-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  flex: none;
+  min-width: 30px;
+  min-height: 29px;
+  padding: 4px 6px;
+  border: 1px solid #c9ef43;
+  border-radius: 7px;
+  background: var(--moss-ui-action-gradient);
+  color: #161c0e;
+  font: 650 11px/1.3 system-ui,'Segoe UI',sans-serif;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.moss-ui-node .moss-ui-action:disabled { opacity: .46; cursor: default; }
+.moss-ui-node .moss-ui-action:hover:not(:disabled) { filter: brightness(1.09); }
+.moss-ui-node .moss-ui-action:focus-visible { outline: 2px solid #dbff37; outline-offset: 2px; }
+.moss-ui-node .moss-ui-action svg { width: 13px; height: 13px; }
+
+.moss-ui-node .moss-ui-action--large {
+  min-height: 88px;
+  gap: 8px;
+  padding: 12px 8px;
+  font-size: 14px;
+}
+.moss-ui-node .moss-ui-action--large svg { width: 18px; height: 18px; }
+
+.moss-ui-node .moss-ui-data {
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+  background: var(--moss-ui-data-surface);
+  color: #dce0e8;
+  font: 12px/1.65 ui-monospace, 'Cascadia Code', Consolas, monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  overscroll-behavior: contain;
+}
+
+.moss-ui-node .moss-ui-status {
+  min-height: 35px;
+  display: flex;
+  align-items: center;
+  background: var(--moss-ui-shell);
+  border: 1px solid var(--moss-ui-border);
+  border-radius: 8px;
+  gap: 7px;
+  padding: 0 9px;
+  font: 600 12px/1.3 system-ui,'Segoe UI',sans-serif;
+  text-transform: uppercase;
+}
+
+.moss-ui-node .moss-ui-status-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  flex: none;
+  border-radius: 50%;
+  background: #858992;
+}
+.moss-ui-node[data-state='ready'] .moss-ui-status-dot { background: #dbff37; box-shadow: 0 0 8px #dbff3755; }
+.moss-ui-node[data-state='queued'] .moss-ui-status-dot { background: #ffcb69; }
+.moss-ui-node[data-state='error'] .moss-ui-status-dot { background: #ff9387; }
+
+/* Avoid global .lg-node or .comfy-node overrides in new-node packages. */

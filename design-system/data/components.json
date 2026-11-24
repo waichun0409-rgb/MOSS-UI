@@ -1,0 +1,71 @@
+{
+  "pack_id": "moss-ui-jet-black-neon",
+  "version": "1.0.0",
+  "source": "anchor002 #6075 v1.1.2",
+  "semantics": "Required means required when that component is included; optional means include only when the new node needs the capability.",
+  "components": [
+    {
+      "id": "node-shell", "priority": "P0", "required_when": "all MOSS-style nodes",
+      "appearance": "Jet-black #000000 main shell, thin #303030 outline, 9px corners, uppercase 13px semibold title",
+      "behavior": "preserve native ComfyUI select/drag/collapse/socket connections; no DOM pointer interception over sockets",
+      "avoid": ["deep-gray shell", "different sidebar and content title styles", "unbounded height"]
+    },
+    {
+      "id": "section-bar", "priority": "P0", "required_when": "every display/index panel",
+      "appearance": "42px one-row no-wrap bar, #000000; left icon and uppercase title, optional info pill directly to its right; actions aligned at far right",
+      "behavior": "never move buttons under title and never float metadata on top of buttons",
+      "example": "PREVIEW [256 × 192]                    [ICON EXPAND]"
+    },
+    {
+      "id": "info-tag", "priority": "P0", "required_when": "dynamic metadata is shown",
+      "appearance": "#2b2f1b fill, #515a2a border, #dfff6b text, compact radiused tag, uppercase metadata labels and tabular numbers",
+      "behavior": "value updates without shifting onto the toolbar actions",
+      "examples": ["256 × 192", "3 REGIONS", "34B6DC48", "7 HISTORY"]
+    },
+    {
+      "id": "function-button", "priority": "P0", "required_when": "button for functional actions",
+      "appearance": "full neon lime gradient, #c9ef43 border, dark #161c0e label, left SVG icon plus uppercase name",
+      "behavior": "hover, keyboard focus, disabled and success/error feedback required; press must perform labelled action",
+      "examples": ["COPY", "CLEAR", "EXPAND"],
+      "avoid": ["icon-only duplicates", "different colors for same button class"]
+    },
+    {
+      "id": "primary-sidebar-action", "priority": "P1", "required_when": "high-impact explicit actions are located in sidebar",
+      "appearance": "88px min height, 14px medium-bold uppercase text, 18px icon, same neon gradient",
+      "behavior": "must stay clickable at canvas zoom 25%, 40%, 55%; disabled when preconditions not met",
+      "examples": ["PREVIEW LAYOUT", "APPROVE & GENERATE"]
+    },
+    {
+      "id": "data-canvas", "priority": "P0", "required_when": "visual preview exists",
+      "appearance": "#202020 canvas with subtle #505050 dot grid, image object-fit contain, within bounded area",
+      "behavior": "show empty, loading, ready, error; preserve aspect ratio, expose expand option"
+    },
+    {
+      "id": "text-index", "priority": "P0", "required_when": "scrolling text/JSON/regions exists",
+      "appearance": "#202020 data surface, #dce0e8 monospace 12px/1.65, internal vertical scroll on long output",
+      "behavior": "wheel + touch + keyboard + visible Slide/Roll control; output stays selectable; no node height expansion",
+      "examples": ["REGIONS", "FINAL JSON", "LOGS"]
+    },
+    {
+      "id": "history", "priority": "P2", "required_when": "user explicitly requires prior deliveries",
+      "appearance": "245px-side-rail matching INPUTS tag, count info pill, 32px rows, 4 visible records maximum, scroll rail",
+      "behavior": "select a record to restore all relevant indices; LIVE PREVIEW restores current state; CLEAR SELECTION deletes selected record; CLEAR ALL confirms and removes all; persist per node scope",
+      "avoid": ["selecting history silently approving it", "history growing node's height"]
+    },
+    {
+      "id": "status-footer", "priority": "P0", "required_when": "node has execution, loading or data state",
+      "appearance": "35px jet-black strip, left 7px status dot and uppercase status, optional right info pill/version",
+      "behavior": "status changes consistently: AWAITING PREVIEW / QUEUED / READY / ERROR / HISTORY; errors accessible as text"
+    },
+    {
+      "id": "dark-dialog", "priority": "P2", "required_when": "large image or data expansion is offered",
+      "appearance": "#000000 background, dim backdrop, aligned top toolbar, icon + uppercase action labels",
+      "behavior": "focusable, closeable, scrollable; image FIT and 100% modes if relevant; copy must use exact payload"
+    },
+    {
+      "id": "native-sockets", "priority": "P0", "required_when": "ComfyUI node",
+      "appearance": "uppercase slot names integrated into sidebar, preserve ComfyUI type coloring and connection affordances",
+      "behavior": "must never hide a socket, replace its functionality or hijack input values"
+    }
+  ]
+}

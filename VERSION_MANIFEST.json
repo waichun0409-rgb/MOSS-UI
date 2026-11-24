@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "bundle": "MOSS-UI",
+  "bundle_version": "0.1.0",
+  "date": "2026-11-25",
+  "status": "private-repository release candidate; static and isolated logic checks; not a production Desktop certification",
+  "components": [
+    {
+      "id": "node-appearance",
+      "version": "0.6.0",
+      "anchor": "OUTLOOK-001",
+      "source_upload": "ComfyUI-MOSS-Appearance(1).zip",
+      "original_archive": "archives/ComfyUI-MOSS-Appearance.zip",
+      "sha256": "d0ded4c33032d0b90ff7780842f3bfd7a6759e0fc3cdbb453ef16eb72c13ea00",
+      "install_path": "packages/ComfyUI-MOSS-Appearance",
+      "frontend_directory": "web",
+      "frontend_extension": "MOSS.Appearance",
+      "files": [
+        {
+          "archive_member": "ComfyUI-MOSS-Appearance/README.md",
+          "path": "packages/ComfyUI-MOSS-Appearance/README.md",
+          "sha256": "5be245b2270fe68fb5ad7c28e3b07b1a3a181970bddaea4489ae9adbb2b4238d",
+          "bytes": 2613
+        },
+        {
+          "archive_member": "ComfyUI-MOSS-Appearance/web/appearance.js",
+          "path": "packages/ComfyUI-MOSS-Appearance/web/appearance.js",
+          "sha256": "7441e24081fc70e2d3933fa80be445be7c160e84be8ba9dcba8c7043d618e12d",
+          "bytes": 16636
+        },
+        {
+          "archive_member": "ComfyUI-MOSS-Appearance/web/panel.css",
+          "path": "packages/ComfyUI-MOSS-Appearance/web/panel.css",
+          "sha256": "25fe4db21b127474eab99943a94eb4b7fbf86acbbf3756fb15dd8cb1ca6e09e1",
+          "bytes": 3987
+        },
+        {
+          "archive_member": "ComfyUI-MOSS-Appearance/web/skin.css",
+          "path": "packages/ComfyUI-MOSS-Appearance/web/skin.css",
+          "sha256": "53b4d1c53b3a0c4309e19dd3092996fbbcc3bfca2c954ee0a377f38e083b2526",
+          "bytes": 12202
+        },
+        {
+          "archive_member": "ComfyUI-MOSS-Appearance/web/skin.mjs",
+          "path": "packages/ComfyUI-MOSS-Appearance/web/skin.mjs",
+          "sha256": "f88295c2c0a9fe352587d568082d9a0284294c0f1c13401c87becfa41881f58c",
+          "bytes": 30000
+        },
+        {
+          "archive_member": "ComfyUI-MOSS-Appearance/web/title-tags.mjs",
+          "path": "packages/ComfyUI-MOSS-Appearance/web/title-tags.mjs",
+          "sha256": "0ba29c27055764fe5fa687cd2b387014dd7c558e969f5631ace553bff9581097",
+          "bytes": 3834
+        },
+        {
+          "archive_member": "ComfyUI-MOSS-Appearance/web/whole-style.mjs",
+          "path": "packages/ComfyUI-MOSS-Appearance/web/whole-style.mjs",
+          "sha256": "5b5aeeda54531a2d0f0a919e7d0ec2e30fe90193d3541d15926c54f87e537247",
+          "bytes": 2267
+        },
+        {
+          "archive_member": "ComfyUI-MOSS-Appearance/__init__.py",
+          "path": "packages/ComfyUI-MOSS-Appearance/__init__.py",
+          "sha256": "6beeadd5287128c81bdb6abffc37c36101684cbbf8124e1ca6cda63110428abc",
+          "bytes": 133
+        }
+      ]
+    },
+    {
+      "id": "group-appearance",
+      "version": "0.4.0",
+      "anchor": "OUTLOOK-001",
+      "source_upload": "ComfyUI-MOSS-Group-Appearance(1).zip",
+      "original_archive": "archives/ComfyUI-MOSS-Group-Appearance.zip",
+      "sha256": "5fb0253689b11bc3f7da8e154adc56361218f433d63af8d1e2ad28b398b7ca4f",
+      "install_path": "packages/ComfyUI-MOSS-Group-Appearance",
+      "frontend_directory": "web",
+      "frontend_extension": "MOSS.GroupAppearance",
+      "files": [
+        {
+          "archive_member": "ComfyUI-MOSS-Group-Appearance/README.md",
+          "path": "packages/ComfyUI-MOSS-Group-Appearance/README.md",
+          "sha256": "e86704eae0e33ccbc0e396dba49b3679e548bff3237bce648b7e1615007a36ca",
+          "bytes": 2199
+        },
+        {
+          "archive_member": "ComfyUI-MOSS-Group-Appearance/web/group-panel.css",
+          "path": "packages/ComfyUI-MOSS-Group-Appearance/web/group-panel.css",
+          "sha256": "509207c10b7bed23b54f36128c09901c25fa602ab4fdca187ab15c057d44c583",
+          "bytes": 2334
+        },
+        {
+          "archive_member": "ComfyUI-MOSS-Group-Appearance/web/group-tags.mjs",
+          "path": "packages/ComfyUI-MOSS-Group-Appearance/web/group-tags.mjs",
+          "sha256": "4afaba4002892ec2769737978de3066b295ccdb5091eae124a143f657a77a8b1",
+          "bytes": 5950
+        },
+        {
+          "archive_member": "ComfyUI-MOSS-Group-Appearance/web/groups.js",
+          "path": "packages/ComfyUI-MOSS-Group-Appearance/web/groups.js",
+          "sha256": "3a3d0ada4e3922099391bde938be83ad1f4789625cb89333da6eb8803abcae15",
+          "bytes": 22597
+        },
+        {
+          "archive_member": "ComfyUI-MOSS-Group-Appearance/__init__.py",
+          "path": "packages/ComfyUI-MOSS-Group-Appearance/__init__.py",
+          "sha256": "b85c558143e35f48f2db9b9793111353f0215a02ae7b4ed0e048f227fb172731",
+          "bytes": 142
+        }
+      ]
+    },
+    {
+      "id": "layout-review",
+      "version": "1.1.4",
+      "anchor": "Layout incremental release",
+      "source_upload": "MOSS_Layout_Review_Custom_Nodes_v1.1.4(2).zip",
+      "original_archive": "archives/MOSS_Layout_Review_Custom_Nodes_v1.1.4.zip",
+      "sha256": "755fbcb1fd83e3ed3c3a07b03f7d617f9e0fc1495d6f70a3a39e76b9cab1e37a",
+      "install_path": "packages/moss_layout_review",
+      "frontend_directory": "web_v1_1_4",
+      "frontend_extension": "MossLayout.Review",
+      "files": [
+        {
+          "archive_member": "README_zh-Hant.md",
+          "path": "docs/upstream/moss_layout_review/README_zh-Hant.md",
+          "sha256": "0e53a3fd46d1403c002610f6559ca6f3239f603071e2d4a1fda7727fabbbb139",
+          "bytes": 1705
+        },
+        {
+          "archive_member": "moss_layout_review/nodes.py",
+          "path": "packages/moss_layout_review/nodes.py",
+          "sha256": "55fd1d63ab6efcac33d960b4bff151978fa8f4ccc6f8f817a16d842712c8d47f",
+          "bytes": 31265
+        },
+        {
+          "archive_member": "moss_layout_review/prompt_routing.py",
+          "path": "packages/moss_layout_review/prompt_routing.py",
+          "sha256": "eb2b2092d89c51d4833bfcf2430a3df5c14ca190ff33ba8e023b60b585be208a",
+          "bytes": 4083
+        },
+        {
+          "archive_member": "moss_layout_review/web_v1_1_4/history.mjs",
+          "path": "packages/moss_layout_review/web_v1_1_4/history.mjs",
+          "sha256": "dfdf72ea680ea9ee5a1688fc8b741972dfaa8d2a0e6dc1d95b282a225e825ff4",
+          "bytes": 1809
+        },
+        {
+          "archive_member": "moss_layout_review/web_v1_1_4/layout-review-v1.1.4.css",
+          "path": "packages/moss_layout_review/web_v1_1_4/layout-review-v1.1.4.css",
+          "sha256": "eba26505f84cd708d9a75629341db7b838ccf52c0b604609c4cb4cc0ed01e195",
+          "bytes": 19027
+        },
+        {
+          "archive_member": "moss_layout_review/web_v1_1_4/layout-review-v1.1.4.js",
+          "path": "packages/moss_layout_review/web_v1_1_4/layout-review-v1.1.4.js",
+          "sha256": "cf33459f8b328eb1c802d5a79251716fd900d5254807858642473923f87462cb",
+          "bytes": 45448
+        },
+        {
+          "archive_member": "moss_layout_review/__init__.py",
+          "path": "packages/moss_layout_review/__init__.py",
+          "sha256": "e7ab293cd36d819e091dc3a506bf5c1cd1eb9eccd3f89ba597dfa910f3844958",
+          "bytes": 457
+        }
+      ]
+    }
+  ],
+  "workflow_is_dependency": false,
+  "license_status": "GPL-3.0-only for original contributions to extent of rights; third-party provenance pending; original upstream archives unchanged",
+  "design_reference": {
+    "archive": "MOSS_UI_DESIGN_EXPERIENCE_PACK_v1.0_Anchor002.zip",
+    "sha256": "5b2cb22a04ed60129d596a965e478ba038301e439d57c06e1de11becfaee5d14",
+    "files_copied": 10,
+    "status": "historical Anchor 002 v1.0 design reference, not installed code"
+  },
+  "workflow_reference": {
+    "name": "MOSS_IMAGE_LLM_PROMPTING_V1.7.2_3WAY(1).json",
+    "sha256": "1a06e96eb4653191499a8bacd44cc640da1ed1e9f2f0f81eb9d2db2d9d8bfbfe",
+    "included": false,
+    "root_nodes": 71,
+    "root_groups": 13,
+    "subgraphs": 20,
+    "total_nodes": 222,
+    "total_groups": 29,
+    "appearance_metadata": {
+      "mossAppearance": {
+        "schema_version": 1,
+        "scope_count": 15
+      },
+      "mossGroupAppearance": {
+        "schema_version": 1,
+        "scope_count": 6
+      }
+    },
+    "layout_nodes": [
+      {
+        "id": 6075,
+        "type": "MossLayoutDraftPreview",
+        "graph": "root"
+      },
+      {
+        "id": 6080,
+        "type": "MossLayoutPlan",
+        "graph": "subgraph"
+      },
+      {
+        "id": 6082,
+        "type": "MossLayoutPromptRoute",
+        "graph": "subgraph"
+      },
+      {
+        "id": 6074,
+        "type": "MossLayoutControls",
+        "graph": "subgraph"
+      }
+    ]
+  },
+  "integration_anchor": "001",
+  "maintainer": "waichun0409-rgb",
+  "license_files": [
+    "LICENSE",
+    "NOTICE.md",
+    "docs/LICENSE_STATUS.md",
+    "packages/ComfyUI-MOSS-Appearance/LICENSE",
+    "packages/ComfyUI-MOSS-Appearance/LICENSE_NOTICE.md",
+    "packages/ComfyUI-MOSS-Group-Appearance/LICENSE",
+    "packages/ComfyUI-MOSS-Group-Appearance/LICENSE_NOTICE.md",
+    "packages/moss_layout_review/LICENSE",
+    "packages/moss_layout_review/LICENSE_NOTICE.md"
+  ]
+}

@@ -1,0 +1,293 @@
+[data-moss-appearance-skin] {
+    --moss-skin-ink: #f3f4f6;
+    --moss-skin-muted: #b5b7bd;
+    --moss-skin-line: #303030;
+    --moss-skin-action: var(--moss-skin-mixed-action, linear-gradient(105deg, var(--moss-skin-action-start),
+        var(--moss-skin-accent) var(--moss-skin-action-stop), var(--moss-skin-action-end)));
+    --moss-skin-action-ink: var(--moss-skin-mixed-ink, #161c0e);
+    --color-component-node-widget-background: var(--moss-skin-well);
+    --color-component-node-widget-background-hovered: color-mix(in srgb, var(--moss-skin-surface) 78%, white);
+    --color-component-node-widget-background-highlighted: var(--moss-skin-accent);
+    --color-component-node-foreground: var(--moss-skin-body-ink);
+    --color-muted-foreground: var(--moss-skin-muted);
+}
+
+.lg-node[data-moss-appearance-skin] > [data-testid="node-inner-wrapper"] {
+    --component-node-background: var(--moss-skin-surface) !important;
+    background-color: var(--moss-skin-title) !important;
+}
+
+.lg-node[data-moss-appearance-skin] .lg-node-header {
+    background-color: var(--moss-skin-title) !important;
+    box-shadow: inset 0 -1px var(--moss-skin-line);
+    color: var(--moss-skin-title-ink);
+    text-transform: uppercase;
+}
+
+.lg-node[data-moss-appearance-skin] [data-testid="node-collapse-button"] {
+    background-color: var(--moss-skin-title);
+    box-shadow: inset 0 0 0 1px var(--moss-skin-line);
+    color: var(--moss-skin-accent);
+}
+
+.lg-node[data-moss-appearance-skin] [data-testid="node-collapse-button"] i {
+    color: var(--moss-skin-accent);
+}
+
+.lg-node[data-moss-appearance-compact="gradient"][data-collapsed="true"] .lg-node-header {
+    --moss-skin-compact-dark: color-mix(in srgb, var(--moss-skin-title) 15%, black);
+    background: linear-gradient(90deg, var(--moss-skin-accent) 2.5%, var(--moss-skin-compact-dark) 2.5% 42%,
+        color-mix(in srgb, var(--moss-skin-accent) 24%, black)) !important;
+    color: var(--moss-skin-accent);
+}
+
+.lg-node[data-moss-appearance-compact="lime"][data-collapsed="true"] .lg-node-header {
+    background: linear-gradient(90deg, var(--moss-skin-action-start),
+        var(--moss-skin-compact-accent) var(--moss-skin-action-stop), var(--moss-skin-action-end)) !important;
+    color: #161c0e;
+}
+
+.lg-node[data-moss-appearance-compact][data-collapsed="true"] [data-testid="node-collapse-button"] {
+    background-color: #000;
+}
+
+.lg-node[data-moss-appearance-skin][data-moss-node-mix] > [data-testid="node-inner-wrapper"] {
+    background: transparent !important;
+}
+
+.lg-node[data-moss-appearance-skin][data-moss-node-mix] .lg-node-header {
+    background: var(--moss-skin-mixed-title) !important;
+    color: #f3f4f6;
+    text-shadow: 0 1px 2px #000, 0 0 2px #000;
+}
+
+.lg-node[data-moss-node-mix][data-moss-appearance-compact="lime"][data-collapsed="true"] .lg-node-header {
+    background: var(--moss-skin-mixed-compact) !important;
+}
+
+.lg-node[data-moss-node-mix] [data-testid^="node-body-"] {
+    background: var(--moss-skin-mixed-body) !important;
+}
+
+.lg-node[data-moss-node-tag] [data-testid="node-title"]:not(:has(input)) > .truncate {
+    flex: 0 1 auto;
+    min-width: 0;
+    padding: 1px 6px;
+    border: 1px solid transparent;
+    border-radius: var(--moss-node-tag-radius);
+    background: var(--moss-node-tag-fill) padding-box, var(--moss-node-tag-edge) border-box;
+    color: #f3f4f6;
+}
+
+.lg-node[data-moss-appearance-skin] .lg-node-widgets,
+.dom-widget > [data-moss-appearance-skin],
+[data-moss-appearance-skin]:is(input, textarea, select, button, [role="listbox"], [data-slot="select-content"]) {
+    color: var(--moss-skin-body-ink);
+    accent-color: var(--moss-skin-accent);
+    scrollbar-color: #8a9e46 var(--moss-skin-surface);
+}
+
+:where(.lg-node[data-moss-appearance-skin] .lg-node-widgets, .dom-widget > [data-moss-appearance-skin])
+    :is(input:not([type="color"], [type="range"], [type="checkbox"], [type="radio"]), textarea, select, [role="combobox"]),
+[data-moss-appearance-skin]:is(input:not([type="color"], [type="range"], [type="checkbox"], [type="radio"]), textarea, select, [role="listbox"], [data-slot="select-content"]) {
+    background-color: var(--moss-skin-well);
+    color: var(--moss-skin-body-ink);
+    caret-color: var(--moss-skin-accent);
+}
+
+.lg-node[data-moss-appearance-skin] .lg-node-widgets button.bg-component-node-widget-background:not([role], [aria-invalid], [aria-disabled="true"], :disabled),
+.dom-widget > [data-moss-appearance-skin] button:not([role], [aria-invalid], [aria-disabled="true"], :disabled) {
+    background: var(--moss-skin-action);
+    color: var(--moss-skin-action-ink);
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.lg-node[data-moss-appearance-skin] .lg-node-widgets [role="switch"] > span:first-child {
+    background: #363636;
+}
+
+.lg-node[data-moss-appearance-skin] .lg-node-widgets [role="switch"][aria-checked="true"] > span:first-child,
+.lg-node[data-moss-appearance-skin] .lg-node-widgets [role="group"] button[aria-pressed="true"] {
+    background: var(--moss-skin-accent);
+    color: #161c0e;
+}
+
+.lg-node[data-moss-appearance-skin] .lg-node-widgets [role="switch"] > span:first-child > span {
+    background: #141414;
+}
+
+.lg-node[data-moss-appearance-skin] .lg-node-widgets .p-toggleswitch {
+    --p-toggleswitch-background: #363636;
+    --p-toggleswitch-checked-background: var(--moss-skin-accent);
+    --p-toggleswitch-checked-hover-background: var(--moss-skin-accent);
+    --p-toggleswitch-handle-background: #141414;
+    --p-toggleswitch-handle-checked-background: #141414;
+}
+
+.lg-node[data-moss-appearance-skin] .lg-node-widgets input[role="switch"][aria-checked="true"] ~ .p-toggleswitch-slider {
+    background: var(--moss-skin-accent);
+}
+
+.lg-node[data-moss-appearance-skin] .lg-node-widgets .p-slider {
+    --p-slider-range-background: var(--moss-skin-accent);
+    --p-slider-handle-background: var(--moss-skin-accent);
+    --p-slider-handle-content-background: var(--moss-skin-accent);
+}
+
+.lg-node[data-moss-appearance-skin] .lg-node-widgets :is([data-slot="slider-range"], [data-slider-range]),
+.lg-node[data-moss-appearance-skin] .lg-node-widgets [role="slider"]:not(input) {
+    background-color: var(--moss-skin-accent);
+}
+
+[data-moss-appearance-skin] [data-slot="slider-track"][data-orientation="horizontal"] {
+    background-color: #000 !important;
+}
+
+[data-moss-appearance-skin] [data-slot="slider-range"][data-orientation="horizontal"] {
+    background: var(--moss-skin-action) !important;
+}
+
+.lg-node[data-moss-appearance-skin] .lg-node-widgets :focus-visible:not([aria-invalid="true"]),
+.dom-widget > [data-moss-appearance-skin] :focus-visible:not([aria-invalid="true"]) {
+    outline-color: var(--moss-skin-accent);
+}
+
+[data-moss-appearance-skin]:is([role="listbox"], [data-slot="select-content"]) [role="option"]:is([data-highlighted], [aria-selected="true"]) {
+    background: #2b2f1b;
+    color: var(--moss-skin-accent);
+}
+
+[data-moss-appearance-skin]:is(.litecontextmenu, .graphdialog, .p-select-overlay, [data-testid="widget-select-default-overlay"], [data-slot="select-content"]) {
+    background: var(--moss-skin-title) !important;
+    border-color: var(--moss-skin-line) !important;
+    color: var(--moss-skin-title-ink);
+    color-scheme: dark;
+}
+
+[data-moss-appearance-skin]:is(.litecontextmenu, .p-select-overlay, [data-testid="widget-select-default-overlay"]) :is(.litemenu-entry, [role="option"]) {
+    color: var(--moss-skin-title-ink);
+}
+
+[data-moss-appearance-skin]:is(.litecontextmenu, .p-select-overlay, [data-testid="widget-select-default-overlay"])
+    :is(.litemenu-entry:hover, [role="option"][data-highlighted], [role="option"][aria-selected="true"]) {
+    background-color: #2b2f1b;
+    color: var(--moss-skin-accent);
+}
+
+.graphdialog[data-moss-appearance-skin] :is(input, textarea) {
+    background: var(--moss-skin-well);
+    color: var(--moss-skin-body-ink);
+    caret-color: var(--moss-skin-accent);
+}
+
+/* The multiline reading/editing area matches the #6075 REGIONS and FINAL JSON canvas. */
+[data-moss-appearance-skin] :is(textarea, [contenteditable="true"][aria-multiline="true"]),
+[data-moss-appearance-skin]:is(textarea, [contenteditable="true"][aria-multiline="true"]) {
+    background-color: #202020 !important;
+    color: #dce0e8;
+    caret-color: var(--moss-skin-accent);
+    scrollbar-color: #8a9e46 #202020;
+}
+
+/* Use the INPUT IMG trigger palette for ordinary, asset and promoted selects. */
+[data-moss-appearance-skin] [data-moss-appearance-control="combo"],
+[data-moss-appearance-skin][data-moss-appearance-control="combo"] {
+    --color-component-node-foreground: var(--moss-skin-action-ink);
+    --color-component-node-foreground-secondary: #313b21;
+    --color-muted-foreground: #313b21;
+    background: var(--moss-skin-action) !important;
+    color: var(--moss-skin-action-ink) !important;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+[data-moss-appearance-skin] [data-moss-appearance-control="combo"]
+    :is([role="combobox"], .p-select-label, .p-dropdown-label, .p-select-dropdown, .p-dropdown-trigger, button[aria-hidden="true"]) {
+    background: transparent !important;
+    color: var(--moss-skin-action-ink) !important;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+[data-moss-appearance-skin] [data-moss-appearance-control="combo"] :is(i[class*="chevron"], svg[class*="chevron"]) {
+    color: var(--moss-skin-mixed-ink, #1c2411) !important;
+}
+
+[data-moss-appearance-skin] [data-moss-appearance-control="combo"]:has(:disabled):not(:has(:enabled)) {
+    filter: saturate(.35);
+}
+
+[data-moss-appearance-skin] [data-moss-appearance-control="number"],
+[data-moss-appearance-skin][data-moss-appearance-control="number"] {
+    --color-component-node-foreground: #f3f4f6;
+    --color-component-node-foreground-secondary: #f3f4f6;
+    --color-muted-foreground: #f3f4f6;
+    background: var(--moss-skin-mixed-number, var(--moss-skin-action)) left center /
+        var(--moss-skin-value, 0%) 100% no-repeat #000 !important;
+    color: #f3f4f6;
+    font-variant-numeric: tabular-nums;
+    -webkit-text-stroke: 1.35px #161c0e;
+    paint-order: stroke fill;
+}
+
+[data-moss-appearance-skin] [data-moss-appearance-control="number"] [class*="bg-primary-background/15"] {
+    background-color: transparent;
+}
+
+[data-moss-appearance-skin] [data-moss-appearance-control="number"]
+    :is(input[role="spinbutton"], input[type="number"], .p-inputnumber-input) {
+    background: transparent !important;
+    color: #f3f4f6 !important;
+    font-weight: 650;
+    caret-color: #f3f4f6;
+    -webkit-text-stroke: inherit;
+    paint-order: inherit;
+}
+
+[data-moss-appearance-skin] [data-moss-appearance-control="number"] input[data-moss-value-mirror]:not(:focus) {
+    color: transparent !important;
+    -webkit-text-stroke: 0;
+}
+
+[data-moss-appearance-skin] [data-moss-appearance-control="number"]
+    :is(input[data-moss-value-mirror]:focus, input[data-moss-value-flat]) {
+    color: var(--moss-value-edit-ink, #fff) !important;
+    -webkit-text-stroke: 0;
+}
+
+[data-moss-appearance-skin] .moss-number-readout {
+    position: absolute;
+    inset: 0;
+    display: block;
+    align-content: center;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    padding: 0 4px;
+    pointer-events: none;
+    font: inherit;
+    font-weight: 650;
+    background: linear-gradient(90deg, #000 var(--moss-value-ink-cut), #fff var(--moss-value-ink-cut)) border-box;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-stroke: 0;
+}
+
+[data-moss-appearance-skin] input[data-moss-value-mirror]:focus + .moss-number-readout { visibility: hidden; }
+
+[data-moss-appearance-skin] [data-moss-appearance-control="number"]
+    :is([data-testid="decrement"], [data-testid="increment"], .p-inputnumber-button) {
+    background: transparent;
+    color: #f3f4f6;
+    filter: drop-shadow(0 0 1px #000) drop-shadow(0 0 1px #000);
+}
+
+[data-moss-appearance-skin] [data-moss-appearance-control="number"]
+    :is([data-testid="decrement"], [data-testid="increment"], .p-inputnumber-button):hover:not(:disabled) {
+    background: #161c0e20;
+}
+
+[data-moss-appearance-skin] [data-moss-appearance-control="number"]:focus-within:not(:has([aria-invalid="true"])) {
+    box-shadow: inset 0 0 0 1px #495227;
+}

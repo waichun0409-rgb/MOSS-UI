@@ -1,0 +1,136 @@
+:host {
+    color-scheme: dark;
+    display: block;
+    padding: 10px;
+    color: #f3f4f6;
+    font: 13px/1.45 system-ui, "Microsoft JhengHei UI", sans-serif;
+}
+
+section {
+    display: grid;
+    gap: 8px;
+    padding: 11px;
+    border: 1px solid #303030;
+    border-radius: 9px;
+    background: #000;
+}
+
+header, .toggle, .fields label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+header, .fields label { justify-content: space-between; }
+h2 { margin: 0; font-size: 14px; font-weight: 750; }
+p { margin: 0; color: #b5b7bd; }
+.toggle { white-space: nowrap; }
+input[type="checkbox"] { accent-color: #dbff37; }
+
+.info {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 7px;
+    border: 1px solid #303030;
+    border-radius: 7px;
+}
+
+.info span {
+    padding: 1px 5px;
+    border: 1px solid #515a2a;
+    border-radius: 5px;
+    background: #2b2f1b;
+    color: #dfff6b;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.fields {
+    display: grid;
+    gap: 7px;
+    padding: 9px;
+    border: 1px solid #303030;
+    border-radius: 7px;
+    background: #202020;
+}
+
+.palette {
+    display: grid;
+    gap: 7px;
+    padding-top: 8px;
+    border-top: 1px solid #414141;
+}
+.palette[hidden] { display: none; }
+
+input, select, button { font: inherit; }
+input[type="number"], select { width: 87px; }
+button {
+    min-height: 34px;
+    padding: 5px 9px;
+    border: 1px solid #424242;
+    border-radius: 6px;
+    color: #f3f4f6;
+    background: #202020;
+    cursor: pointer;
+}
+.primary {
+    border-color: #c9ef43;
+    color: #161c0e;
+    background: linear-gradient(105deg, #74f986, #d8ff35 75%, #ebff56);
+    font-weight: 750;
+}
+.presets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.appearance-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+.appearance-tabs button { background: #101210; }
+.appearance-tabs [aria-selected="true"] { border-color: #879c44; color: #dbff37; background: #1b2114; }
+.appearance-tab-content { display: grid; gap: 8px; }
+.appearance-tab-content[hidden] { display: none; }
+.whole-presets button { text-align: left; overflow: hidden; }
+.whole-presets button::before {
+    content: "";
+    display: inline-block;
+    width: 12px;
+    height: 10px;
+    margin-inline-end: 6px;
+    border-radius: 3px;
+    background: var(--swatch);
+}
+.whole-preview {
+    padding: 5px;
+    border: 1px solid #3b403b;
+    border-radius: 7px;
+    background: repeating-conic-gradient(#2d302d 0 25%, #181b18 0 50%) 0 0 / 12px 12px;
+}
+.whole-preview > div:first-child { height: 13px; border-radius: 4px 4px 0 0; }
+.whole-preview > div:last-child { padding: 8px; border-radius: 0 0 4px 4px; }
+.whole-preview span { display: block; height: 10px; border-radius: 3px; }
+.fields .whole-opacity { display: grid; grid-template-columns: minmax(0, 1fr); }
+.whole-opacity span { display: flex; justify-content: space-between; }
+.whole-opacity output { color: #dbff37; }
+.whole-opacity input { width: 100%; margin: 0; accent-color: #dbff37; }
+details { border: 1px solid #303030; border-radius: 7px; }
+summary { padding: 8px 10px; cursor: pointer; font-weight: 700; }
+details > p { padding: 0 9px 8px; }
+.tag-fields { margin: 0; min-width: 0; }
+.tag-fields label[hidden] { display: none; }
+.tag-fields select { width: min(57%, 11em); }
+.tag-fields input[type="number"] { width: 63px; }
+.tag-preview { padding: 6px; border-radius: 5px; background: #0c0e0d; }
+.tag-preview span {
+    display: inline-block;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-transform: uppercase;
+    padding: 1px 6px;
+    border: 1px solid transparent;
+    box-sizing: border-box;
+}
+.tag-preview [data-moss-node-tag] {
+    border-radius: var(--moss-node-tag-radius);
+    background: var(--moss-node-tag-fill) padding-box, var(--moss-node-tag-edge) border-box;
+}
+button:disabled { opacity: .45; cursor: default; }
+:focus-visible { outline: 2px solid #dbff37; outline-offset: 2px; }
