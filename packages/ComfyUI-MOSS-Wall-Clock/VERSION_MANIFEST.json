@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "moss-wall-clock",
+  "version": "0.1.0",
+  "node_type": "Graph Engineering/MOSS Wall Clock",
+  "frontend_directory": "web",
+  "frontend_extension": "GraphEngineering.MossWallClock",
+  "widget_name": "clock",
+  "widget_type": "ge-wall-clock",
+  "license": "GPL-3.0-only",
+  "integration_version": "0.2.0",
+  "date": "2026-11-25",
+  "requires": [
+    "ComfyUI"
+  ],
+  "source": {
+    "package": "ComfyUI-RGB-WallClock",
+    "moss_entry_sha256": "0cb7864206f6bc86a86a55368911996099828ca57298561e4494cfa7dc605a09",
+    "rgb_entry_sha256": "8d7a48872513148c9791af12c95d1710bb8bb7e95cd5f61cb4e73ec37adcb34c",
+    "verbatim_files": [
+      "clock.py",
+      "web/moss-clock.css"
+    ]
+  },
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "dc42aa4defc579a429897edcf1d56ce3c0b69dd6f1f021426fb9b83b76c0d3b0",
+      "bytes": 365
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "00a64fcd362126e15fe9a8d58c84efd80ef7ed7ad4ea3fe87dc33ab7ab04fa8a",
+      "bytes": 1518
+    },
+    {
+      "path": "README.md",
+      "sha256": "1866a48ad00fb1d9d130099b1e635caa3eb6edbb24c794b6b72f8d782b378d1c",
+      "bytes": 1562
+    },
+    {
+      "path": "__init__.py",
+      "sha256": "dbd73e502b75775bd898b0b4742c60d4d1d140da790d2d513b0fc68ed2fdeee0",
+      "bytes": 183
+    },
+    {
+      "path": "clock.py",
+      "sha256": "53ff132d506f32b8114344b9d9b3a394e03036181b344b964e632b094513d34f",
+      "bytes": 3160
+    },
+    {
+      "path": "web/moss-clock.css",
+      "sha256": "dcf0622cb2a78a92a8d5d022f27b1113678d08e53b1cc1365f5188b177ce2bbf",
+      "bytes": 3947
+    },
+    {
+      "path": "web/moss-clock.js",
+      "sha256": "fc13000d807408099678fe8e3b4d5333ea66a2af0ca61cfa273081a4c2a927b1",
+      "bytes": 5546
+    }
+  ]
+}

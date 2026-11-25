@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.2.0 — Wall Clock migration — 2026-11-25
+
+- Add the independent MOSS Wall Clock v0.1.0 package for `Graph Engineering/MOSS Wall Clock`, including existing workflow node `#6118`.
+- Keep the original RGB Wall Clock available alongside the extracted node and document the upgrade for a combined RGB/MOSS installation.
+- Preserve Integration Anchor 001 at `v0.1.0`, the original archives and the three existing source packages.
+
 ## v0.1.0 — Integration Anchor 001 — 2026-11-25
 
 - Establish the first unified release baseline without changing the three upstream component versions.

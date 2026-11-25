@@ -1,5 +1,9 @@
 # License / 授權狀態
 
+## Wall Clock migration — v0.2.0
+
+獨立套件內含 GPL-3.0-only 授權全文和來源公告。已檢視兩個牆鐘的前端、共享後端及樣式。ComfyUI、前端 LiteGraph 和 aiohttp 為主程式提供的執行環境。新套件內只包含牆鐘程式碼、樣式與文件。My Markdown 的 Mermaid、marked、DOMPurify 授權留在該套件。見 [MOSS Wall Clock NOTICE](../packages/ComfyUI-MOSS-Wall-Clock/NOTICE.md)。
+
 ## Integration Anchor 001 — v0.1.0
 
 授權選擇：GNU General Public License version 3 only（`GPL-3.0-only`），適用於 MOSS UI 貢獻者持有必要權利的原創程式碼及原創文件。根目錄 `LICENSE` 為完整 GPL v3 原文，`NOTICE.md` 明確列出授權適用範圍。依使用者授權製作本授權版本，以 GitHub 帳號 `waichun0409-rgb` 作維護者標識；不推定其真實姓名或第三方權利歸屬。

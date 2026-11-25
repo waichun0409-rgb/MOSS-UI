@@ -6,6 +6,26 @@ sha=lambda b:hashlib.sha256(b).hexdigest()
 m=json.loads((R/'VERSION_MANIFEST.json').read_text())
 files=syntax=0
 for c in m['components']:
+    if 'original_archive' not in c:
+        for f in c['files']:
+            path = R / f['path']
+            content = path.read_bytes()
+            assert len(content) == f['bytes'] and sha(content) == f['sha256'], path
+            if path.suffix == '.py':
+                ast.parse(content, filename=str(path))
+                syntax += 1
+            elif path.suffix in ('.js', '.mjs'):
+                subprocess.run(['node', '--input-type=module', '--check'], input=content, check=True)
+                syntax += 1
+        package_manifest = json.loads((R / c['install_path'] / 'VERSION_MANIFEST.json').read_text())
+        assert package_manifest['version'] == c['version']
+        assert package_manifest['node_type'] == c['node_type']
+        by_path = {f['path']: f for f in c['files']}
+        for f in package_manifest['files']:
+            path = f"{c['install_path']}/{f['path']}"
+            assert by_path[path] == {**f, 'path': path}, path
+        print(f"PASS: {len(c['files'])} files verified for {c['id']}")
+        continue
     p=R/c['original_archive']; assert sha(p.read_bytes())==c['sha256']
     with zipfile.ZipFile(p) as z:
         assert z.testzip() is None

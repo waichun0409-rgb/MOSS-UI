@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "bundle": "MOSS-UI",
-  "bundle_version": "0.1.0",
+  "bundle_version": "0.2.0",
   "date": "2026-11-25",
-  "status": "private-repository release candidate; static and isolated logic checks; not a production Desktop certification",
+  "status": "private repository; see Wall Clock acceptance and Anchor 001 validation records",
   "components": [
     {
       "id": "node-appearance",
@@ -163,6 +163,66 @@
           "bytes": 457
         }
       ]
+    },
+    {
+      "id": "moss-wall-clock",
+      "version": "0.1.0",
+      "node_type": "Graph Engineering/MOSS Wall Clock",
+      "frontend_directory": "web",
+      "frontend_extension": "GraphEngineering.MossWallClock",
+      "widget_name": "clock",
+      "widget_type": "ge-wall-clock",
+      "license": "GPL-3.0-only",
+      "install_path": "packages/ComfyUI-MOSS-Wall-Clock",
+      "source_package": "ComfyUI-RGB-WallClock",
+      "workflow_node_id": 6118,
+      "files": [
+        {
+          "path": "packages/ComfyUI-MOSS-Wall-Clock/CHANGELOG.md",
+          "sha256": "dc42aa4defc579a429897edcf1d56ce3c0b69dd6f1f021426fb9b83b76c0d3b0",
+          "bytes": 365
+        },
+        {
+          "path": "packages/ComfyUI-MOSS-Wall-Clock/LICENSE",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+          "bytes": 35149
+        },
+        {
+          "path": "packages/ComfyUI-MOSS-Wall-Clock/NOTICE.md",
+          "sha256": "00a64fcd362126e15fe9a8d58c84efd80ef7ed7ad4ea3fe87dc33ab7ab04fa8a",
+          "bytes": 1518
+        },
+        {
+          "path": "packages/ComfyUI-MOSS-Wall-Clock/README.md",
+          "sha256": "1866a48ad00fb1d9d130099b1e635caa3eb6edbb24c794b6b72f8d782b378d1c",
+          "bytes": 1562
+        },
+        {
+          "path": "packages/ComfyUI-MOSS-Wall-Clock/VERSION_MANIFEST.json",
+          "sha256": "6a748bb61d2ff58b23ee018f791954d480a0d4b2f099430228b8e69878f2e9c5",
+          "bytes": 1904
+        },
+        {
+          "path": "packages/ComfyUI-MOSS-Wall-Clock/__init__.py",
+          "sha256": "dbd73e502b75775bd898b0b4742c60d4d1d140da790d2d513b0fc68ed2fdeee0",
+          "bytes": 183
+        },
+        {
+          "path": "packages/ComfyUI-MOSS-Wall-Clock/clock.py",
+          "sha256": "53ff132d506f32b8114344b9d9b3a394e03036181b344b964e632b094513d34f",
+          "bytes": 3160
+        },
+        {
+          "path": "packages/ComfyUI-MOSS-Wall-Clock/web/moss-clock.css",
+          "sha256": "dcf0622cb2a78a92a8d5d022f27b1113678d08e53b1cc1365f5188b177ce2bbf",
+          "bytes": 3947
+        },
+        {
+          "path": "packages/ComfyUI-MOSS-Wall-Clock/web/moss-clock.js",
+          "sha256": "fc13000d807408099678fe8e3b4d5333ea66a2af0ca61cfa273081a4c2a927b1",
+          "bytes": 5546
+        }
+      ]
     }
   ],
   "workflow_is_dependency": false,
@@ -226,6 +286,9 @@
     "packages/ComfyUI-MOSS-Group-Appearance/LICENSE",
     "packages/ComfyUI-MOSS-Group-Appearance/LICENSE_NOTICE.md",
     "packages/moss_layout_review/LICENSE",
-    "packages/moss_layout_review/LICENSE_NOTICE.md"
-  ]
+    "packages/moss_layout_review/LICENSE_NOTICE.md",
+    "packages/ComfyUI-MOSS-Wall-Clock/LICENSE",
+    "packages/ComfyUI-MOSS-Wall-Clock/NOTICE.md"
+  ],
+  "integration_anchor_commit": "8af9c8ba1e398b7fc2d275842d5ea2906b0377d0"
 }
